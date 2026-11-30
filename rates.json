@@ -1,9 +1,15 @@
 {
  "date": "2026-11-30",
  "solar": "9 Qaws 1405",
- "generated": "2026-11-29T23:20:50+00:00",
+ "generated": "2026-11-30T04:27:57+00:00",
  "static": false,
- "reference": null,
+ "reference": {
+  "market": "sarai",
+  "buy": 64.9,
+  "sell": 64.95,
+  "basis": "held longest",
+  "final": false
+ },
  "markets": [
   {
    "id": "sarai",
