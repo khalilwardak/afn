@@ -1198,3 +1198,8 @@
 {"t": "2026-12-20T06:52:24+00:00", "market": "khorasan", "code": "USD", "buy": 67.3, "sell": 67.35, "post": 18834}
 {"t": "2026-12-20T07:19:05+00:00", "market": "khorasan", "code": "EUR", "buy": 72.1, "sell": 72.3, "post": 18840}
 {"t": "2026-12-20T07:42:43+00:00", "market": "khorasan", "code": "USD", "buy": 67.25, "sell": 67.3, "post": 18843}
+{"t": "2026-12-20T12:05:46+00:00", "market": "khorasan", "code": "USD", "buy": 67.3, "sell": 67.35, "post": 18861, "close": true}
+{"t": "2026-12-20T12:05:46+00:00", "market": "khorasan", "code": "EUR", "buy": 72.0, "sell": 72.2, "post": 18861, "close": true}
+{"t": "2026-12-20T12:05:46+00:00", "market": "khorasan", "code": "PKR", "buy": 235.5, "sell": 236.0, "post": 18861, "close": true}
+{"t": "2026-12-20T12:05:46+00:00", "market": "khorasan", "code": "IRR_BANK", "buy": 0.23, "sell": 0.24, "post": 18861, "close": true}
+{"t": "2026-12-20T12:05:46+00:00", "market": "khorasan", "code": "IRR_CHEQUE", "buy": 0.2, "sell": 0.21, "post": 18861, "close": true}
