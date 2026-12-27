@@ -1,9 +1,15 @@
 {
  "date": "2026-12-27",
  "solar": "6 Jadi 1405",
- "generated": "2026-12-27T01:52:19+00:00",
+ "generated": "2026-12-27T08:36:09+00:00",
  "static": false,
- "reference": null,
+ "reference": {
+  "market": "sarai",
+  "buy": 64.9,
+  "sell": 64.95,
+  "basis": "held longest",
+  "final": false
+ },
  "markets": [
   {
    "id": "sarai",
@@ -198,19 +204,19 @@
     [
      "USD",
      "US dollar",
-     67.65,
-     67.7,
-     "3:59 PM",
-     0.0,
+     67.8,
+     67.85,
+     "11:08 AM",
+     0.22,
      1
     ],
     [
      "EUR",
      "Euro",
-     72.5,
-     72.7,
-     "3:59 PM",
-     0.0,
+     72.2,
+     72.4,
+     "11:01 AM",
+     -0.41,
      1
     ],
     [
