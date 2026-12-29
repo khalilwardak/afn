@@ -1,14 +1,14 @@
 {
  "date": "2026-12-29",
  "solar": "8 Jadi 1405",
- "generated": "2026-12-29T07:45:11+00:00",
+ "generated": "2026-12-29T16:00:30+00:00",
  "static": false,
  "reference": {
   "market": "sarai",
   "buy": 64.9,
   "sell": 64.95,
   "basis": "held longest",
-  "final": false
+  "final": true
  },
  "markets": [
   {
@@ -213,19 +213,19 @@
     [
      "EUR",
      "Euro",
-     72.3,
-     72.5,
-     "11:32 AM",
-     0.14,
+     72.2,
+     72.4,
+     "2:09 PM",
+     0.0,
      1
     ],
     [
      "PKR",
      "Pakistani rupee",
-     237.0,
      237.5,
-     "3:23 PM",
-     0.0,
+     238.0,
+     "2:09 PM",
+     0.21,
      1000
     ],
     [
