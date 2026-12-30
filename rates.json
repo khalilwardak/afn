@@ -1,9 +1,15 @@
 {
  "date": "2026-12-30",
  "solar": "9 Jadi 1405",
- "generated": "2026-12-30T02:48:36+00:00",
+ "generated": "2026-12-30T10:03:50+00:00",
  "static": false,
- "reference": null,
+ "reference": {
+  "market": "sarai",
+  "buy": 64.9,
+  "sell": 64.95,
+  "basis": "held longest",
+  "final": false
+ },
  "markets": [
   {
    "id": "sarai",
@@ -198,28 +204,28 @@
     [
      "USD",
      "US dollar",
-     67.75,
-     67.8,
-     "11:32 AM",
-     0.0,
+     67.85,
+     67.9,
+     "12:27 PM",
+     0.15,
      1
     ],
     [
      "EUR",
      "Euro",
+     72.0,
      72.2,
-     72.4,
-     "2:09 PM",
-     0.0,
+     "2:14 PM",
+     -0.28,
      1
     ],
     [
      "PKR",
      "Pakistani rupee",
-     237.5,
      238.0,
-     "2:09 PM",
-     0.0,
+     238.5,
+     "12:27 PM",
+     0.21,
      1000
     ],
     [
@@ -234,10 +240,10 @@
     [
      "IRRC",
      "Iranian toman (cheque)",
-     0.21,
      0.22,
-     "2:22 PM",
-     0.0,
+     0.23,
+     "2:14 PM",
+     4.65,
      1000
     ]
    ]
