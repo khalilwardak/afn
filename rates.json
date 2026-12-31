@@ -1,9 +1,15 @@
 {
  "date": "2026-12-31",
  "solar": "10 Jadi 1405",
- "generated": "2026-12-30T22:58:37+00:00",
+ "generated": "2026-12-31T03:38:01+00:00",
  "static": false,
- "reference": null,
+ "reference": {
+  "market": "sarai",
+  "buy": 64.9,
+  "sell": 64.95,
+  "basis": "held longest",
+  "final": false
+ },
  "markets": [
   {
    "id": "sarai",
