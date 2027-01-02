@@ -1,9 +1,15 @@
 {
  "date": "2027-01-02",
  "solar": "12 Jadi 1405",
- "generated": "2027-01-02T02:45:32+00:00",
+ "generated": "2027-01-02T09:40:16+00:00",
  "static": false,
- "reference": null,
+ "reference": {
+  "market": "sarai",
+  "buy": 64.9,
+  "sell": 64.95,
+  "basis": "held longest",
+  "final": false
+ },
  "markets": [
   {
    "id": "sarai",
@@ -198,10 +204,10 @@
     [
      "USD",
      "US dollar",
-     68.05,
-     68.1,
-     "2:31 PM",
-     0.0,
+     68.5,
+     68.55,
+     "2:00 PM",
+     0.66,
      1
     ],
     [
@@ -234,10 +240,10 @@
     [
      "IRRC",
      "Iranian toman (cheque)",
-     0.21,
-     0.22,
-     "2:48 PM",
-     0.0,
+     0.27,
+     0.28,
+     "1:31 PM",
+     27.91,
      1000
     ]
    ]
